@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Student</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                Student Records Manager
+            </a>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <div class="card shadow mx-auto" style="max-width: 500px;">
+            <div class="card-header bg-danger text-white">
+                <h4 class="mb-0">Delete Student</h4>
+            </div>
+
+            <div class="card-body text-center">
+                <h5>Are you sure?</h5>
+
+                <p class="text-muted">
+                    Do you really want to delete this student record?
+                </p>
+
+                <p><strong>Student ID:</strong> 101</p>
+                <p><strong>Student Name:</strong> Anitha</p>
+
+                <button class="btn btn-danger" onclick="alert('Student deleted successfully!')">
+                    Yes, Delete
+                </button>
+
+                <a href="view-students.html" class="btn btn-secondary">
+                    Cancel
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center mt-5 py-3 bg-dark text-white">
+        Student Records Manager
+    </footer>
+
+</body>
+</html>
